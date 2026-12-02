@@ -39,7 +39,7 @@ class Snifted:
 
 <!--
   Sobald deine Repos öffentlich sind: Namen unten als Links eintragen,
-  z. B. [Azubly](https://github.com/Snifted/azubly)
+  z. B. [Azunow](https://azunow.de)
 -->
 
 <p align="center">

@@ -37,13 +37,12 @@ class Snifted:
 
 ## `> projects`
 
-<!--
-  Sobald deine Repos öffentlich sind: Namen unten als Links eintragen,
-  z. B. [Azunow](https://azunow.de)
--->
-
 <p align="center">
   <img src="./projects.svg" alt="Projekte" width="100%">
+</p>
+
+<p align="center">
+  <sub>🔗 <a href="https://azunow.de"><b>Azunow</b> – azunow.de</a></sub>
 </p>
 
 <img src="./divider.svg" alt="" width="100%">
